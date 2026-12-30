@@ -1,0 +1,113 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "VITAJU ResponseGuard Preview (documentation-only)",
+    "version": "preview-0.1",
+    "description": "Documentation only: Compare a supplied fictional JSON response to a bounded declared response schema and flag known mismatches. Not callable. Documentation-only product concept. No hosted or callable API, no live endpoint, no subscription, no billing, no promised service or SLA. All examples are fixed and fictional. Do not submit requests, sign up or pay. Never provide actual credentials, client data, logs or personal information."
+  },
+  "servers": [
+    {
+      "url": "https://example.invalid",
+      "description": "Intentionally non-resolving reserved placeholder; no service. Do not execute requests."
+    }
+  ],
+  "x-preview-only": true,
+  "x-service-available": false,
+  "security": [],
+  "paths": {
+    "/preview/example": {
+      "get": {
+        "operationId": "showResponseGuardDocumentationExample",
+        "summary": "Static fictitious example (not callable)",
+        "description": "Documentation placeholder only; not a hosted processing function, no parameters or request body accepted. Feedback should describe the workflow or desired behavior using invented examples only. Do not share actual requests, private source, customer records, sensitive configuration, credentials or logs.",
+        "responses": {
+          "200": {
+            "description": "Illustrative document display only, not an actual HTTP response.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "previewOnly",
+                    "serviceAvailable",
+                    "synthetic",
+                    "note",
+                    "exampleInput",
+                    "illustrativeOutput"
+                  ],
+                  "properties": {
+                    "previewOnly": {
+                      "type": "boolean",
+                      "enum": [
+                        true
+                      ]
+                    },
+                    "serviceAvailable": {
+                      "type": "boolean",
+                      "enum": [
+                        false
+                      ]
+                    },
+                    "synthetic": {
+                      "type": "boolean",
+                      "enum": [
+                        true
+                      ]
+                    },
+                    "note": {
+                      "type": "string"
+                    },
+                    "exampleInput": {
+                      "type": "object",
+                      "description": "Fixed fictitious conceptual input. Never submit data."
+                    },
+                    "illustrativeOutput": {
+                      "type": "object",
+                      "description": "Illustrative outcome only; not actual response."
+                    }
+                  }
+                },
+                "example": {
+                  "previewOnly": true,
+                  "serviceAvailable": false,
+                  "synthetic": true,
+                  "note": "Fixed fictitious conceptual illustration; not an actual external API response or proof of a production service. Some examples are simplified prose rather than wire contract.",
+                  "exampleInput": {
+                    "mode": "schema",
+                    "schema": {
+                      "type": "object",
+                      "required": [
+                        "amount"
+                      ],
+                      "properties": {
+                        "amount": {
+                          "type": "number",
+                          "minimum": 0
+                        }
+                      }
+                    },
+                    "response": {
+                      "amount": -1
+                    },
+                    "formatPolicy": "annotation"
+                  },
+                  "illustrativeOutput": {
+                    "status": "INVALID",
+                    "issue": "MINIMUM",
+                    "responseAuthenticityVerified": false,
+                    "manualReviewRequired": true,
+                    "note": "Illustrative diagnostic summary; not actual HTTP output."
+                  }
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "No service. Non-operational documentation placeholder."
+          }
+        }
+      }
+    }
+  }
+}

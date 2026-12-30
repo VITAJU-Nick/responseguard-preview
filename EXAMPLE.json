@@ -1,0 +1,32 @@
+{
+  "previewOnly": true,
+  "serviceAvailable": false,
+  "synthetic": true,
+  "note": "Fixed fictitious conceptual illustration; not an actual external API response or proof of a production service. Some examples are simplified prose rather than wire contract.",
+  "exampleInput": {
+    "mode": "schema",
+    "schema": {
+      "type": "object",
+      "required": [
+        "amount"
+      ],
+      "properties": {
+        "amount": {
+          "type": "number",
+          "minimum": 0
+        }
+      }
+    },
+    "response": {
+      "amount": -1
+    },
+    "formatPolicy": "annotation"
+  },
+  "illustrativeOutput": {
+    "status": "INVALID",
+    "issue": "MINIMUM",
+    "responseAuthenticityVerified": false,
+    "manualReviewRequired": true,
+    "note": "Illustrative diagnostic summary; not actual HTTP output."
+  }
+}
