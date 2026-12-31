@@ -18,3 +18,12 @@ Documentation-only product concept. No hosted or callable API, no live endpoint,
 
 ## Feedback
 Which response-contract mismatch is most costly in your integrations? Proposed future feedback channel: GitHub Issues in repository `responseguard-preview`, if published and verified. No current feedback URL is promised. Feedback should describe the workflow or desired behavior using invented examples only. Do not share actual requests, private source, customer records, sensitive configuration, credentials or logs.
+
+
+## VITAJU product catalogue and current feedback
+
+- [Explore all twelve VITAJU Guard previews](https://github.com/VITAJU-Nick/VITAJU-Nick#vitaju--guard-series).
+- [Read the existing synthetic example](EXAMPLE.json). This is a documentation illustration, not a live API or customer result.
+- [Share workflow feedback or documentation issues](https://github.com/VITAJU-Nick/responseguard-preview/issues). This is the current GitHub feedback route, superseding any earlier proposed or conditional route above.
+
+Feedback is voluntary: tell us what workflow you would want to review and what outcome would help. Use invented examples only; never share customer records, private configurations, credentials or personal information.
